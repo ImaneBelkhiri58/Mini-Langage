@@ -1,27 +1,36 @@
-# IMAK
+# 🚀 IMAK
 
-IMAK est un mini-langage de programmation écrit en C. L’outil lit un fichier `.imak`, le traduit en code C, le compile avec GCC puis exécute le programme.
+![Langage](https://img.shields.io/badge/Langage-C-blue)
+![Compilateur](https://img.shields.io/badge/Compilateur-GCC-green)
+![Plateforme](https://img.shields.io/badge/Plateforme-Windows-orange)
+![Projet](https://img.shields.io/badge/Projet-1re%20année-purple)
+
+> [!NOTE]
+> IMAK est un mini-langage de programmation réalisé en C. L’outil lit un fichier `.imak`, le traduit en C, le compile avec GCC puis exécute le programme.
 
 ```
 fichier.imak → lexer → parser → fichier.c → GCC → fichier.exe
 ```
 
-## Prérequis
+## 🛠️ Prérequis
 
 - Windows
-- GCC (MinGW, fourni avec Dev-C++) accessible dans le `PATH` : vérifier avec `gcc --version`
+- GCC (MinGW, fourni avec Dev-C++)
 
-## Installation et utilisation
+> [!TIP]
+> Vérifiez que GCC est installé avec `gcc --version`.
+
+## ▶️ Installation et utilisation
 
 Dans un terminal, à la racine du projet :
 
-```
+```bash
 gcc src/main.c src/lexer.c src/parser.c -o imak.exe
 .\imak.exe exemples\exemple.imak
 .\imak.exe exemples\calcultrice.imak
 ```
 
-## Exemple
+## 📝 Exemple
 
 ```
 # Table de multiplication
@@ -40,7 +49,7 @@ program
 end program
 ```
 
-## Syntaxe
+## 📚 Syntaxe
 
 | IMAK | Équivalent en C |
 |---|---|
@@ -56,25 +65,28 @@ end program
 | `cast` … `again while (condition)` | `do … while` |
 | `stop`, `skip` | `break`, `continue` |
 
-Opérateurs : `+ - * % == != < > <= >= && || !`
+**Opérateurs :** `+ - * % == != < > <= >= && || !`
 
-Commentaires : `# sur une ligne` ou `/ sur plusieurs lignes /`
+**Commentaires :** `# sur une ligne` ou `/ sur plusieurs lignes /`
 
-## Limites actuelles
+## ⚠️ Limites actuelles
 
-- Pas de division : le symbole `/` sert aux commentaires.
-- La lecture d’un `txt` avec `read` ne prend qu’un seul mot.
-- Le lancement automatique du programme est prévu pour Windows.
+> [!WARNING]
+> - La division n’est pas prise en charge : le symbole `/` sert aux commentaires.
+> - La lecture d’un `txt` avec `read` ne prend qu’un seul mot.
+> - Le lancement automatique du programme est prévu pour Windows.
 
-## Structure du projet
+## 📁 Structure du projet
 
 ```
-src/       code source (main, lexer, parser)
-exemples/  programmes .imak
-docs/      rapport et présentation
+src/         code source (main, lexer, parser)
+exemples/    programmes .imak
+docs/        rapport et présentation
+README.md    description du projet
 ```
 
-## Équipe
+## 👩‍💻 Équipe
 
-Imane Belkhiri, Maroua Touil, Aya Assali, Khaoula Elhassouny  
-Suptech Informatique, 1re année, 2026–2027
+Imane Belkhiri, Maroua Touil, Aya Assali, Khaoula Elhassouny
+
+**Suptech Informatique**, 1re année, 2026–2027
