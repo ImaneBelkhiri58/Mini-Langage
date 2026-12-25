@@ -1,0 +1,68 @@
+
+# Calculatrice IMAK
+
+program
+
+    number choix
+    number a
+    number b
+    number resultat
+    number i
+
+    show "===== CALCULATRICE IMAK ====="
+    show "1. Addition"
+    show "2. Soustraction"
+    show "3. Multiplication"
+    show "4. Puissance"
+    show "5. Modulo"
+
+    show "Choisissez une operation : "
+    read choix
+
+    show "Premier nombre : "
+    read a
+
+    show "Deuxieme nombre : "
+    read b
+
+    choose choix
+
+        option 1
+            resultat = a + b
+            show "Resultat : ", resultat
+            stop
+
+        option 2
+            resultat = a - b
+            show "Resultat : ", resultat
+            stop
+
+        option 3
+            resultat = a * b
+            show "Resultat : ", resultat
+            stop
+
+        option 4
+            resultat = 1
+            for i from 1 to b step 1 do
+                resultat = resultat * a
+            endfor
+            show "Resultat : ", resultat
+            stop
+
+        option 5
+            check (b != 0)
+                resultat = a % b
+                show "Resultat : ", resultat
+            otherwise
+                show "Erreur : modulo par zero !"
+            endcheck
+            stop
+
+        other
+            show "Choix invalide !"
+
+    endchoose
+
+end program
+
